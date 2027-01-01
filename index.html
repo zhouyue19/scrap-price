@@ -6,8 +6,8 @@ font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB",
 .hd{background:linear-gradient(135deg,#0f2b46,#1b4b74);border-radius:16px;padding:18px;
 color:#fff;margin-bottom:12px}
 .hd h1{font-size:21px;font-weight:700;letter-spacing:.5px}
-.hd .d{font-size:13px;color:#9fb3c8;margin-top:6px}
-.hd .f{font-size:11px;color:#7d93aa;margin-top:8px;text-align:right}
+.hd .d{font-size:13px;color:#c8d6e5;margin-top:6px}
+.hd .f{font-size:11px;color:#9fb3c8;margin-top:8px;text-align:right}
 .warn{background:#fef3c7;color:#92400e;border-radius:10px;padding:10px 12px;
 font-size:13px;line-height:1.5;margin-bottom:12px}
 .cu{background:#fff7ed;border-left:4px solid #c2410c;border-radius:12px;
@@ -16,7 +16,7 @@ padding:14px 14px 6px;margin-bottom:12px}
 .card{background:#fff;border-radius:14px;overflow:hidden;margin-bottom:12px;
 box-shadow:0 1px 3px rgba(15,43,70,.06)}
 .sh{display:flex;justify-content:space-between;align-items:center;padding:11px 14px;color:#fff}
-.sh b{font-size:15px;font-weight:700}.sh span{font-size:11px;opacity:.85}
+.sh b{font-size:15px;font-weight:700}.sh span{font-size:11px;opacity:.88}
 .r{display:flex;justify-content:space-between;align-items:baseline;padding:12px 14px;
 border-bottom:1px solid #f3f4f6}
 .r:last-child{border-bottom:0}
@@ -34,19 +34,18 @@ font-size:12px;color:#4b5563;line-height:1.9}
 justify-content:space-between}
 .foot{font-size:11px;color:#9ca3af;line-height:1.8;margin-top:14px;padding:0 4px}
 .up{color:#dc2626}.dn{color:#059669}.fl{color:#6b7280}
-.load{text-align:center;color:#6b7280;font-size:13px;padding:30px 0}
 .refresh{display:block;text-align:center;margin:16px auto 0;padding:11px;
 background:#0f2b46;color:#fff;border-radius:10px;font-size:14px;text-decoration:none}
-</style></head><body><div id="app"><div class="load">正在取今日报价…</div></div><script>
-var API = "https://ntfy.sh/scrap_price_sichuan_2026/json?poll=1&since=20h";
-function esc(s){return String(s).replace(/[&<>]/g,function(c){
+</style></head><body><div id="app"></div><script>
+var DATA = {"quote_date":"2026-12-31","is_fallback":true,"fetched_at":"2027-01-01 16:21","sections":[{"name":"废铜","accent":"#b45309","rows":[{"name":"光亮线","low":83.8,"high":83.9},{"name":"紫铜刨花","low":74.8,"high":77.8},{"name":"黄杂铜","low":49.2,"high":49.7}],"low":false},{"name":"废铝","accent":"#0f766e","rows":[{"name":"光亮铝线","low":15.7,"high":15.9,"dir":"跌","chg":0.3},{"name":"铝合金","low":14.4,"high":14.6,"dir":"跌","chg":0.3},{"name":"机生铝","low":13.3,"high":13.5,"dir":"跌","chg":0.3}],"low":false},{"name":"废钢","accent":"#0e7490","rows":[{"name":"重废≥6mm","low":1.69,"high":1.79},{"name":"中废≥4mm","low":1.49,"high":1.59},{"name":"统废","low":1.24,"high":1.34},{"name":"边角料","low":1.74,"high":1.84}],"low":false},{"name":"废不锈钢","accent":"#6d28d9","rows":[{"name":"成都不锈钢304新料","low":8.85,"high":8.95,"dir":"跌","chg":0.1},{"name":"304刨花","low":7.35,"high":7.65,"dir":"跌","chg":0.1},{"name":"316炉料","low":20.1,"high":20.3,"dir":"涨","chg":0.3},{"name":"201统料","low":3.2,"high":3.3,"dir":"跌","chg":0.05}],"low":false},{"name":"废电瓶","accent":"#1d4ed8","rows":[{"name":"电动车电瓶","low":8.05,"high":8.1},{"name":"汽车大白","low":6.57,"high":6.62}],"low":false},{"name":"废铁","accent":"#78716c","rows":[{"name":"统一废铁","low":1.165,"high":1.265},{"name":"机件生铁","low":1.515,"high":1.615},{"name":"冲花铁边料","low":1.645,"high":1.745},{"name":"马达铁","low":1.565,"high":1.665}],"low":false},{"name":"废铅","accent":"#1d4ed8","rows":[{"name":"软铅皮","low":11.12,"high":11.52},{"name":"轮箍铅","low":10.57,"high":10.97}],"low":false},{"name":"废锌","accent":"#7c3aed","rows":[{"name":"破碎锌","low":10.17,"high":10.57},{"name":"锌合金（无铅）","low":10.41,"high":10.81},{"name":"锌合金（含铅）","low":9.61,"high":10.01}],"low":false},{"name":"废纸","accent":"#059669","rows":[{"name":"废书纸","low":1.12,"high":1.22},{"name":"废纸箱","low":0.82,"high":0.92},{"name":"废报纸","low":1.27,"high":1.37}],"low":false}],"chengdu":{"date":"","cu":[],"steel":[]},"futures":[{"name":"沪铜","last":98950.0,"chg":7480.0,"pct":8.18,"unit":"吨"},{"name":"沪铝","last":18075.0,"chg":245.0,"pct":1.37,"unit":"吨"},{"name":"沪锌","last":24430.0,"chg":350.0,"pct":1.45,"unit":"吨"},{"name":"沪铅","last":15555.0,"chg":0.0,"pct":0.0,"unit":"吨"},{"name":"沪镍","last":112710.0,"chg":2700.0,"pct":2.45,"unit":"吨"},{"name":"沪锡","last":306000.0,"chg":11270.0,"pct":3.82,"unit":"吨"},{"name":"黄金","last":769.8,"chg":1.46,"pct":0.19,"unit":"克"},{"name":"白银","last":10113.0,"chg":213.0,"pct":2.15,"unit":"千克"},{"name":"螺纹钢","last":2946.0,"chg":6.0,"pct":0.2,"unit":"吨"},{"name":"不锈钢","last":13675.0,"chg":235.0,"pct":1.75,"unit":"吨"},{"name":"热卷","last":3088.0,"chg":12.0,"pct":0.39,"unit":"吨"},{"name":"铁矿石","last":606.5,"chg":-0.5,"pct":-0.08,"unit":"吨"}],"sources":{"primary":"八闽废帮 fj139.com（四川每日行情）","extra":"中国废品网 zgfp.com（成都补充品类）","futures":"新浪财经"},"stats":{"total_rows":28,"sections":9,"elapsed_sec":5.0}};
+function esc(s){return String(s==null?'':s).replace(/[&<>]/g,function(c){
   return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
 function num(v){ if(v===null||v===undefined||v===''||isNaN(v)) return '—';
   var n=Number(v);
   return Math.abs(n)>=1000 ? Math.round(n).toLocaleString('en-US')
-                           : (Math.round(n*100)/100).toString(); }
+                           : (Math.round(n*1000)/1000).toString();}
 function chg(r){
-  if((r.dir!=='涨'&&r.dir!=='跌')&&(r.chg===null||r.chg===undefined||isNaN(r.chg))) return '';
+  if(r.chg===null||r.chg===undefined||isNaN(r.chg)) return '';
   var c=Math.abs(Number(r.chg)||0), t, cl;
   if(r.dir==='涨'){t='▲'+num(c);cl='up';}
   else if(r.dir==='跌'){t='▼'+num(c);cl='dn';}
@@ -59,60 +58,47 @@ function rows(list, withTon){
     h+='<div class="r"><span class="n">'+esc(r.name)+'</span>'
       +'<span class="right"><span class="p">'+rng(r.low,r.high)
       +'<small>元/公斤</small></span>'+chg(r)
-      +(withTon?('<span class="ton">'+rng(r.low_t!==undefined?r.low_t:r.low*1000,r.high_t!==undefined?r.high_t:r.high*1000)
+      +(withTon?('<span class="ton">'+rng(r.low!==null&&r.low!==undefined?Math.round(r.low*1000):null,r.high!==null&&r.high!==undefined?Math.round(r.high*1000):null)
       +' 元/吨</span>'):'')+'</span></div>';}
   return h;}
 function render(d){
   var h='';
   h+='<div class="hd"><h1>成都废料回收报价</h1><div class="d">'
-    +esc(d.quote_date)+' · 单价：元/公斤</div><div class="f">更新 '
+    +esc(d.quote_date)+' 报价 · 单位：元/公斤</div><div class="f">服务器抓取更新 '
     +esc(d.fetched_at)+'</div></div>';
-  if(d.is_fallback) h+='<div class="warn">当日报价尚未发布，以下为最近一期报价，非今日价。</div>';
+  if(d.is_fallback) h+='<div class="warn">今日报价尚未发布或休市，以下为最近一期（'
+    +esc(d.quote_date)+'）报价，非今日价。</div>';
   var cu=null, i;
   for(i=0;i<d.sections.length;i++) if(d.sections[i].name==='废铜') cu=d.sections[i];
   if(cu && cu.rows.length){
-    h+='<div class="cu"><h2>今日成都废铜回收价</h2>'+rows(cu.rows,false)+'</div>';}
+    h+='<div class="cu"><h2>废铜回收参考价</h2>'
+      +rows(cu.rows,true)+'</div>';}
   for(i=0;i<d.sections.length;i++){var s=d.sections[i];
     if(s.name==='废铜'&&cu) continue;
     if(!s.rows || !s.rows.length) continue;
+    var tag='';
+    if(s.low) tag='<i style="font-style:normal;font-weight:400;font-size:10px;opacity:.85;margin-left:6px">数值偏低·供参考</i>';
+    else if(s.date) tag='<i style="font-style:normal;font-weight:400;font-size:10px;opacity:.85;margin-left:6px">'+esc(s.date)+'</i>';
     h+='<div class="card"><div class="sh" style="background:'+s.accent+'"><b>'
-      +esc(s.name)+(s.low?'<i style="font-style:normal;font-weight:400;font-size:10px;opacity:.85;margin-left:6px">数值偏低·供参考</i>':'')+'</b><span>'+s.rows.length+' 个品名 · 元/公斤</span></div>'
+      +esc(s.name)+tag+'</b><span>'+s.rows.length+' 个品名 · 元/公斤</span></div>'
       +rows(s.rows,true)+'</div>';}
-  var sd=d.chengdu||{};
-  if((sd.cu&&sd.cu.length)||(sd.steel&&sd.steel.length)){
-    h+='<div class="mini"><b>成都现货参考（'+esc(sd.date)+'，元/公斤）</b>';
-    if(sd.cu&&sd.cu.length) h+=sd.cu.map(function(p){return esc(p[0])+' '+num(p[1]);}).join(' ｜ ');
-    if(sd.steel&&sd.steel.length) h+='<br>废钢：'+sd.steel.map(function(p){
-      return esc(p[0])+' '+num(p[1])+' 元/吨';}).join(' ｜ ');
-    h+='</div>';}
   var fu=d.futures||[];
   if(fu.length){
     h+='<div class="mini"><b>期货行情参考（现货基准，非废料价）</b><div class="fut">';
     for(i=0;i<fu.length;i++){var f=fu[i];var t,cl;
       if(f.chg===null||f.chg===undefined||isNaN(f.chg)){t='—';cl='fl';}
-      else if(f.chg>0){t='▲'+Math.abs(f.pct).toFixed(2)+'%';cl='up';}
-      else if(f.chg<0){t='▼'+Math.abs(f.pct).toFixed(2)+'%';cl='dn';}
+      else if(f.chg>0){t='▲'+(f.pct!==null&&f.pct!==undefined?Math.abs(f.pct).toFixed(2):'—')+'%';cl='up';}
+      else if(f.chg<0){t='▼'+(f.pct!==null&&f.pct!==undefined?Math.abs(f.pct).toFixed(2):'—')+'%';cl='dn';}
       else {t='持平';cl='fl';}
-      var unit=(f.unit==='克')?'元/克':('元/'+f.unit);
       h+='<div><span>'+esc(f.name)+' '+num(f.last)+'</span><span class="'+cl
         +'" style="font-size:12px">'+t+'</span></div>';}
     h+='</div></div>';}
-  h+='<div class="foot">铜 / 铝 来源：废金属资讯网·四川每日行情（实时）；'
-    +'钢 / 不锈钢 / 铁 / 铅 / 锌 / 纸 来源：中国废品网 zgfp.com（数值偏低，仅供参考） ／ 新浪财经<br>'
+  h+='<div class="foot">铜 / 铝 / 电瓶 / 不锈钢 来源：八闽废帮 fj139.com·四川每日行情；'
+    +'钢 / 铁 / 铅 / 锌 / 纸 来源：中国废品网 zgfp.com·成都行情 ／ 期货：新浪财经<br>'
+    +'Termux 服务器每天北京时间 08:00 / 11:30 / 14:00 / 18:00 自动抓取更新，本页每 10 分钟自动刷新。<br>'
     +'废料价为厂家挂牌收购区间，实际成交按品相、含量、地区议价。</div>';
   h+='<a class="refresh" href="javascript:location.reload()">刷新报价</a>';
   document.getElementById('app').innerHTML=h;}
-function fail(e){
-  document.getElementById('app').innerHTML='<div class="warn">暂时取不到今日报价'
-    +'（数据服务没响应），请过一会儿刷新本页。<br>'+esc(e)+'</div>';}
-// 数据层是 ntfy 的 NDJSON：一行一条消息，取最后一条（最新）解析
-fetch(API+(API.indexOf('?')<0?'?':'&')+'_='+Date.now(),{cache:'no-store'})
-  .then(function(r){return r.text();})
-  .then(function(t){
-    var lines=t.split('\n').filter(function(x){return x.trim();});
-    if(!lines.length) throw new Error('还没有数据，等明天早上更新');
-    var o=JSON.parse(lines[lines.length-1]);
-    var d=JSON.parse(o.message);
-    render(d);})
-  .catch(function(e){ fail(e && e.message ? e.message : e); });
+if(DATA){ render(DATA); } else { document.getElementById('app').innerHTML='<div class="warn">暂无报价数据</div>'; }
+setTimeout(function(){ location.reload(); }, 10*60*1000);
 </script></body></html>
